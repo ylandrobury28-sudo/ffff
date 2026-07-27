@@ -187,13 +187,40 @@ font-size:20px;
 }
 
 }
+
+.navbar{
+position:fixed;top:0;left:0;width:100%;
+background:rgba(15,15,15,.95);
+backdrop-filter:blur(10px);
+display:flex;justify-content:space-between;align-items:center;
+padding:18px 8%;z-index:9999;
+box-shadow:0 0 20px rgba(0,255,100,.15);
+}
+.logo{font-size:26px;font-weight:700;color:#39ff7a;}
+.navbar ul{display:flex;list-style:none;gap:30px;}
+.navbar a{text-decoration:none;color:#fff;font-weight:500;}
+.navbar a:hover{color:#39ff7a;}
+
 </style>
 
 </head>
 
 <body>
 
-<section class="hero">
+<nav class="navbar">
+<div class="logo">🧤 Ylandro Bury</div>
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#profiel">Profiel</a></li>
+<li><a href="#stats">Statistieken</a></li>
+<li><a href="#skills">Sterke Punten</a></li>
+<li><a href="#about">Over Mij</a></li>
+<li><a href="#video">Highlights</a></li>
+</ul>
+</nav>
+
+
+<section class="hero" id="home">
 
 <div>
 
@@ -207,7 +234,7 @@ font-size:20px;
 
 <div class="container">
 
-<div class="card profile">
+<div class="card profile" id="profiel">
 
 <div class="photo">
 
@@ -239,7 +266,7 @@ font-size:20px;
 
 </div>
 
-<div class="card">
+<div class="card" id="stats">
 
 <h2 class="title">Statistieken</h2>
 
@@ -273,7 +300,7 @@ font-size:20px;
 
 </div>
 
-<div class="card">
+<div class="card" id="skills">
 
 <h2 class="title">Sterke Punten</h2>
 
@@ -289,7 +316,7 @@ font-size:20px;
 
 </div>
 
-<div class="card">
+<div class="card" id="about">
 
 <h2 class="title">Over Mij</h2>
 
@@ -304,7 +331,7 @@ Mijn doel is om mezelf verder te ontwikkelen en op een hoog niveau te keepen.
 
 </div>
 
-<div class="card youtube">
+<div class="card youtube" id="video">
 
 <h2 class="title">Highlight Video</h2>
 
